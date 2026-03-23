@@ -1,0 +1,25 @@
+name: lenswebaudit_ui
+description: LensWebAudit UI (Flutter client)
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  file_selector: ^1.0.3
+  http: ^1.2.2
+  url_launcher: ^6.3.2
+  web_socket_channel: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/help/guides.json

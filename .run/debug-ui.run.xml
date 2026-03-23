@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="debug-ui" type="FlutterRunConfigurationType" factoryName="Flutter">
+    <option name="filePath" value="$PROJECT_DIR$/ui/lib/main.dart" />
+    <option name="additionalArgs" value="-d windows" />
+    <method v="2" />
+  </configuration>
+</component>
